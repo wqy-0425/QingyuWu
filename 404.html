@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Qingyu Wu</title>
+  <meta name="description" content="The requested page could not be found on Qingyu Wu's personal website.">
+  <meta name="theme-color" content="#f6f8fa">
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml">
+
+  <!-- Match the saved theme before first paint, same as index.html. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          theme = "dark";
+        }
+      } catch (error) {
+        theme = "light";
+      }
+      root.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="error-page" id="main">
+    <div class="container">
+      <div class="error-card">
+        <img class="error-avatar" src="assets/avatar.svg" alt="Geometric Y monogram avatar of Qingyu Wu" width="80" height="80">
+        <p class="error-code" aria-hidden="true">404</p>
+        <h1>Page not found</h1>
+        <p class="error-intro">The page you were looking for has moved or never existed. Let's get you back to the homepage.</p>
+        <a class="btn btn-primary" href="index.html">Back to homepage</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

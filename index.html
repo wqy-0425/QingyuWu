@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qingyu Wu — BSc Computer Science | CSI205TC</title>
+  <meta name="description" content="Personal website of Qingyu Wu, BSc Computer Science student at Xi'an Jiaotong-Liverpool University. Coursework projects in networking and distributed computing.">
+  <meta name="author" content="Qingyu Wu">
+  <meta name="theme-color" content="#f6f8fa">
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml">
+
+  <!-- Set the colour theme before first paint to avoid a flash of the wrong theme. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          theme = "dark";
+        }
+      } catch (error) {
+        theme = "light";
+      }
+      root.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="Qingyu Wu — back to top">
+        <img class="brand-mark" src="assets/avatar.svg" alt="" width="32" height="32">
+        <span>Qingyu Wu</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">BSc Computer Science · Xi'an Jiaotong-Liverpool University</p>
+          <h1 id="hero-title">Qingyu Wu</h1>
+          <p class="hero-tagline">I study how data moves — <strong>networking</strong> and <strong>distributed systems</strong>, from socket buffers to MapReduce job schedulers.</p>
+          <p class="hero-lead">Coursework portfolio for CSI205TC Networking and Distributed Computing, with a focus on measurements that can be reproduced.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact</a>
+          </div>
+          <dl class="hero-facts">
+            <div>
+              <dt>Focus</dt>
+              <dd>Networks &amp; distributed systems</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>BSc Computer Science</dd>
+            </div>
+            <div>
+              <dt>Module</dt>
+              <dd>CSI205TC</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-portrait">
+          <div class="portrait-frame">
+            <img src="assets/avatar.svg" alt="Abstract teal geometric avatar with a Y monogram and network node dots" width="240" height="240">
+          </div>
+          <figcaption>Abstract geometric avatar with a Y monogram.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker">01 — About</p>
+          <h2 id="about-title">A student of networks, data, and the space between</h2>
+        </header>
+        <div class="prose">
+          <p>I am a BSc Computer Science student at Xi'an Jiaotong-Liverpool University (XJTLU). My interests sit where systems meet data: how packets travel across a network, how work is split across machines, and how to measure what actually happens rather than what the diagram promises.</p>
+          <p><strong>CSI205TC Networking and Distributed Computing</strong> brought those threads together. Through the module I built socket-level TCP and UDP streaming, wrote MapReduce from first principles in Python, and benchmarked the same word-count workload on Hadoop and Spark. This site collects those experiments while I keep exploring fault tolerance, distributed storage and network measurement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker">02 — Skills</p>
+          <h2 id="skills-title">Tools I reach for</h2>
+          <p class="section-lead">Languages, systems and data tooling used across coursework, labs and side projects. Comfortable moving between a terminal, a packet capture and a cluster job.</p>
+        </header>
+
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="chips" aria-label="Programming languages">
+              <li class="chip">Python</li>
+              <li class="chip">Java</li>
+              <li class="chip">C/C++</li>
+              <li class="chip">SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Systems &amp; networking</h3>
+            <ul class="chips" aria-label="Systems and networking tools">
+              <li class="chip">Linux</li>
+              <li class="chip">Wireshark</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; distributed computing</h3>
+            <ul class="chips" aria-label="Data and distributed computing tools">
+              <li class="chip">Hadoop</li>
+              <li class="chip">Spark</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Workflow</h3>
+            <ul class="chips" aria-label="Development workflow tools">
+              <li class="chip">Git</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker">03 — Projects</p>
+          <h2 id="projects-title">Coursework builds</h2>
+          <p class="section-lead">Three experiments in moving data reliably and counting words at scale, each one backed by measurements taken in the module VM.</p>
+        </header>
+
+        <div class="projects">
+          <article class="card" aria-labelledby="project-1-title">
+            <p class="card-kicker">Project 01</p>
+            <h3 id="project-1-title">TCP/UDP Video Streaming over Sockets</h3>
+            <p class="card-text">A Python client–server pair that streams video frames over both TCP and UDP so the two transport behaviours can be compared directly. Includes buffer tuning plus simple jitter and packet-loss instrumentation.</p>
+            <ul class="tags" aria-label="Technologies used in the video streaming project">
+              <li>Python</li>
+              <li>Sockets</li>
+              <li>TCP/UDP</li>
+              <li>Wireshark</li>
+            </ul>
+            <a class="card-link" href="#" aria-label="Read more about TCP/UDP Video Streaming over Sockets (placeholder link)">Project details <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card" aria-labelledby="project-2-title">
+            <p class="card-kicker">Project 02</p>
+            <h3 id="project-2-title">MapReduce Word Count in Pure Python</h3>
+            <p class="card-text">A from-scratch MapReduce implementation running map, shuffle and reduce across multiple processes. A small harness benchmarks it against an equivalent single-process baseline.</p>
+            <ul class="tags" aria-label="Technologies used in the MapReduce project">
+              <li>Python</li>
+              <li>MapReduce</li>
+              <li>multiprocessing</li>
+              <li>Benchmarking</li>
+            </ul>
+            <a class="card-link" href="#" aria-label="Read more about MapReduce Word Count in Pure Python (placeholder link)">Project details <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card" aria-labelledby="project-3-title">
+            <p class="card-kicker">Project 03</p>
+            <h3 id="project-3-title">Hadoop &amp; Spark Word Count Benchmark</h3>
+            <p class="card-text">The same word-count job executed on Hadoop MapReduce and on Spark, measuring runtime across several input sizes and cluster configurations. The write-up compares throughput, startup cost and scalability.</p>
+            <ul class="tags" aria-label="Technologies used in the Hadoop and Spark project">
+              <li>Hadoop</li>
+              <li>Spark</li>
+              <li>HDFS</li>
+              <li>Big data</li>
+            </ul>
+            <a class="card-link" href="#" aria-label="Read more about the Hadoop and Spark Word Count Benchmark (placeholder link)">Project details <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+
+        <p class="coursework-note"><strong>Coursework demos:</strong> this page is Question 2; the other four tasks are submitted as separate folders in the accompanying archive.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <p class="section-kicker">04 — Contact</p>
+          <h2 id="contact-title">Let's talk networks</h2>
+          <p class="section-lead">Open to coursework collaborations, internships and any conversation about distributed systems. The fastest route is email.</p>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:qingyu.wu@example.com">qingyu.wu@example.com</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/wqy-0425" rel="me">github.com/wqy-0425</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Qingyu Wu. All rights reserved.</p>
+      <p>Built for CSI205TC coursework.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
